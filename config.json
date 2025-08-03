@@ -1,0 +1,28 @@
+{
+  "default_config": {
+    "target_candidates": 112,
+    "max_pages": 10,
+    "candidates_per_page": 20,
+    "delay_between_candidates": [2, 4],
+    "delay_between_pages": [5, 8],
+    "page_load_timeout": 30,
+    "download_timeout": 15,
+    "max_retries": 3,
+    "headless": false,
+    "download_dir": "cv_downloads",
+    "session_cookies_file": "indeed_session_cookies.json",
+    "progress_file": "download_progress.json"
+  },
+  "selectors": {
+    "candidate_name": "a[data-testid='NameCell']",
+    "candidate_location": "[data-testid='CandidateInfoColumn-location']",
+    "candidate_experience": "[data-testid='CandidateInfoColumn-experience']",
+    "candidate_status": "[data-testid='CandidateInfoColumn-status']",
+    "download_button": "[data-testid='download-resume-inline']",
+    "pagination_next": "button.css-1ba28i1.e8ju0x50:not([aria-label*='candidat'])"
+  },
+  "urls": {
+    "base_url": "https://employers.indeed.com",
+    "candidates_list": "https://employers.indeed.com/candidates?statusName=All"
+  }
+}
